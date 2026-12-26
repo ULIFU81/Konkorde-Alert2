@@ -14501,3 +14501,6 @@
 {"record_type":"bot_cycle","event_time_ms":1798277873417}
 {"record_type":"processing_error","system":"ml_rsi","interval":"15m","event_time_ms":1798277877003,"message":"Faltan TELEGRAM_TOKEN / TELEGRAM_CHAT_ID; no se puede enviar a Telegram."}
 {"record_type":"telegram_delivery_error","context":"daily_summary","event_time_ms":1798277877006,"message":"Faltan TELEGRAM_TOKEN / TELEGRAM_CHAT_ID; no se puede enviar a Telegram."}
+{"record_type":"bot_cycle","event_time_ms":1798278179239}
+{"record_type":"processing_error","system":"ml_rsi","interval":"15m","event_time_ms":1798278182861,"message":"Faltan TELEGRAM_TOKEN / TELEGRAM_CHAT_ID; no se puede enviar a Telegram."}
+{"record_type":"telegram_delivery_error","context":"daily_summary","event_time_ms":1798278182862,"message":"Faltan TELEGRAM_TOKEN / TELEGRAM_CHAT_ID; no se puede enviar a Telegram."}

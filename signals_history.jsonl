@@ -26128,3 +26128,8 @@
 {"record_type":"processing_error","system":"ml_rsi","interval":"15m","event_time_ms":1798756030985,"message":"Faltan TELEGRAM_TOKEN / TELEGRAM_CHAT_ID; no se puede enviar a Telegram."}
 {"record_type":"processing_error","system":"ml_rsi","interval":"1h","event_time_ms":1798756030986,"message":"Faltan TELEGRAM_TOKEN / TELEGRAM_CHAT_ID; no se puede enviar a Telegram."}
 {"record_type":"telegram_delivery_error","context":"daily_summary","event_time_ms":1798756030988,"message":"Faltan TELEGRAM_TOKEN / TELEGRAM_CHAT_ID; no se puede enviar a Telegram."}
+{"record_type":"bot_cycle","event_time_ms":1798756334055}
+{"record_type":"processing_error","system":"koncorde","interval":"1w","event_time_ms":1798756339487,"message":"Faltan TELEGRAM_TOKEN / TELEGRAM_CHAT_ID; no se puede enviar a Telegram."}
+{"record_type":"processing_error","system":"ml_rsi","interval":"15m","event_time_ms":1798756339488,"message":"Faltan TELEGRAM_TOKEN / TELEGRAM_CHAT_ID; no se puede enviar a Telegram."}
+{"record_type":"processing_error","system":"ml_rsi","interval":"1h","event_time_ms":1798756339489,"message":"Faltan TELEGRAM_TOKEN / TELEGRAM_CHAT_ID; no se puede enviar a Telegram."}
+{"record_type":"telegram_delivery_error","context":"daily_summary","event_time_ms":1798756339491,"message":"Faltan TELEGRAM_TOKEN / TELEGRAM_CHAT_ID; no se puede enviar a Telegram."}

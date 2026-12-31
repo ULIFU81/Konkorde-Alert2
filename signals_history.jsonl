@@ -26192,3 +26192,7 @@
 {"record_type":"processing_error","system":"koncorde","interval":"1w","event_time_ms":1798760347634,"message":"Faltan TELEGRAM_TOKEN / TELEGRAM_CHAT_ID; no se puede enviar a Telegram."}
 {"record_type":"processing_error","system":"ml_rsi","interval":"15m","event_time_ms":1798760347635,"message":"Faltan TELEGRAM_TOKEN / TELEGRAM_CHAT_ID; no se puede enviar a Telegram."}
 {"record_type":"processing_error","system":"ml_rsi","interval":"1h","event_time_ms":1798760347636,"message":"Faltan TELEGRAM_TOKEN / TELEGRAM_CHAT_ID; no se puede enviar a Telegram."}
+{"record_type":"bot_cycle","event_time_ms":1798760650826}
+{"record_type":"processing_error","system":"koncorde","interval":"1w","event_time_ms":1798760656006,"message":"Faltan TELEGRAM_TOKEN / TELEGRAM_CHAT_ID; no se puede enviar a Telegram."}
+{"record_type":"processing_error","system":"ml_rsi","interval":"15m","event_time_ms":1798760656007,"message":"Faltan TELEGRAM_TOKEN / TELEGRAM_CHAT_ID; no se puede enviar a Telegram."}
+{"record_type":"processing_error","system":"ml_rsi","interval":"1h","event_time_ms":1798760656008,"message":"Faltan TELEGRAM_TOKEN / TELEGRAM_CHAT_ID; no se puede enviar a Telegram."}

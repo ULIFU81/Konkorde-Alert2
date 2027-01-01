@@ -37,8 +37,6 @@
   "koncorde_last_position_15m": "baja",
   "ml_rsi_last_closed_candle_1h": "1798729199999",
   "history_event_ids": [
-    "794f051e6823debb01f65ecd",
-    "eb7d43399e90bc3e15cdd5a2",
     "426d0363ca6eee91f1dd626c",
     "4be9fb73204fe5a2e5d82814",
     "73ef9cbc112502fa1937c663",
@@ -5036,7 +5034,9 @@
     "b0abe64a3960fe9897be7af6",
     "3a9ac47b83ac5e61313ceacb",
     "0b01694d9d040dd0face07e4",
-    "48044c64c064305241d8b70a"
+    "48044c64c064305241d8b70a",
+    "2674e732a90cb6d37d2c99f9",
+    "e5028e754a5722021f5c45c3"
   ],
   "ml_rsi_live_signal_1d": "gris",
   "ml_rsi_last_closed_candle_1d": "1793836799999",
@@ -5265,7 +5265,7 @@
       "telegram_sent_at_ms": 1794225659367
     }
   },
-  "last_cycle_ms": 1798798718952,
+  "last_cycle_ms": 1798799025517,
   "bitman_last_closed_1h": "1798797599999",
   "bitman_last_closed_4h": "1798790399999",
   "bitman_last_closed_1d": "1798761599999",
@@ -5275,11 +5275,11 @@
   "koncorde_last_closed_15m": "1794388499999",
   "koncorde_live_position_15m": "baja",
   "daily_summary_sent": "2026-12-25",
-  "last_data_ok_15m": 1798798718952,
-  "last_data_ok_1h": 1798798718952,
-  "last_data_ok_4h": 1798798718952,
-  "last_data_ok_1d": 1798798718952,
-  "last_data_ok_1w": 1798798718952,
+  "last_data_ok_15m": 1798799025517,
+  "last_data_ok_1h": 1798799025517,
+  "last_data_ok_4h": 1798799025517,
+  "last_data_ok_1d": 1798799025517,
+  "last_data_ok_1w": 1798799025517,
   "bitman_last_closed_1w": "1798415999999",
   "koncorde_last_closed_1w": "1797811199999",
   "koncorde_live_green_marron_sign_1h": -1,
